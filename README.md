@@ -32,33 +32,25 @@
 ## 🎓 Academic Achievements
 
 
+
+
 <table>
-  <tr>
-    <td align="center" width="33%">
-      <strong>University of Guelph</strong>
-      <br><br>
-      <img src="Degree_University_of_guelph_enhanced.png"
-           width="220"
-           alt="University of Guelph Degree">
-    </td>
-
-    <td align="center" width="33%">
-      <strong>Western University</strong>
-      <br><br>
-      <img src="Degree_Western_university_enhanced.png"
-           width="220"
-           alt="Western University Degree">
-    </td>
-
-    <td align="center" width="33%">
-      <strong>University of Waterloo</strong>
-      <br><br>
-      <img src="Degree_University_of_waterloo_enhanced.png"
-           width="220"
-           alt="University of Waterloo Degree">
-    </td>
-  </tr>
+<tr>
+<td align="center">
+<b>University of Guelph</b><br><br>
+<img src="./Degree_University_of_guelph_enhanced.png" width="180" alt="Guelph Degree">
+</td>
+<td align="center">
+<b>Western University</b><br><br>
+<img src="./Degree_Western_university_enhanced.png" width="180" alt="Western Degree">
+</td>
+<td align="center">
+<b>University of Waterloo</b><br><br>
+<img src="./Degree_University_of_waterloo_enhanced.png" width="180" alt="Waterloo Degree">
+</td>
+</tr>
 </table>
+
 
 
 
