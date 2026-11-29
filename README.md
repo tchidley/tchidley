@@ -38,7 +38,7 @@
       <strong>University of Guelph</strong>
       <br><br>
       <img src="Degree_University_of_guelph_enhanced.png"
-           width="100%"
+           width="220"
            alt="University of Guelph Degree">
     </td>
 
@@ -46,7 +46,7 @@
       <strong>Western University</strong>
       <br><br>
       <img src="Degree_Western_university_enhanced.png"
-           width="100%"
+           width="220"
            alt="Western University Degree">
     </td>
 
@@ -54,11 +54,17 @@
       <strong>University of Waterloo</strong>
       <br><br>
       <img src="Degree_University_of_waterloo_enhanced.png"
-           width="100%"
+           width="220"
            alt="University of Waterloo Degree">
     </td>
   </tr>
 </table>
+
+
+
+
+
+
 
 
 
