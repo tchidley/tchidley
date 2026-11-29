@@ -34,19 +34,19 @@
 
     <div class="degree">
       <h3>University of Guelph</h3>
-      <img src="images/guelph_degree.png"
+      <img src="Degree_University_of_guelph_enhanced.png"
            alt="University of Guelph Degree">
     </div>
 
     <div class="degree">
       <h3>Western University</h3>
-      <img src="images/western_degree.png"
+      <img src="Degree_Western_university_enhanced.png"
            alt="Western University Degree">
     </div>
 
     <div class="degree">
       <h3>University of Waterloo</h3>
-      <img src="images/waterloo_degree.png"
+      <img src="Degree_University_of_waterloo_enhanced.png"
            alt="University of Waterloo Degree">
     </div>
 
