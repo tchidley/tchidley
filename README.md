@@ -24,6 +24,85 @@
 - 🔬 Interested in scientific computing and computational chemistry
 
 
+
+## 🎓 Academic Achievements
+
+<section class="education">
+
+
+  <div class="degrees">
+
+    <div class="degree">
+      <h3>University of Guelph</h3>
+      <img src="images/guelph_degree.png"
+           alt="University of Guelph Degree">
+    </div>
+
+    <div class="degree">
+      <h3>Western University</h3>
+      <img src="images/western_degree.png"
+           alt="Western University Degree">
+    </div>
+
+    <div class="degree">
+      <h3>University of Waterloo</h3>
+      <img src="images/waterloo_degree.png"
+           alt="University of Waterloo Degree">
+    </div>
+
+  </div>
+</section>
+
+<style>
+.education {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.education h2 {
+  font-size: 30px;
+  margin-bottom: 35px;
+}
+
+.degrees {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.degree {
+  max-width: 340px;
+  padding: 12px;
+  border: 1.5px solid #b89a55;
+  border-radius: 5px;
+  background: #fff;
+}
+
+.degree h3 {
+  font-size: 17px;
+  margin: 8px 0 14px;
+}
+
+.degree img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid #e5d9bd;
+}
+
+@media (max-width: 600px) {
+  .degree {
+    max-width: 100%;
+  }
+}
+</style>
+
+
+
+
+
+
 ## 🛠️ Technologies & Tools
 
 
