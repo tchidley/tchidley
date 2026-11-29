@@ -64,8 +64,6 @@ More projects coming soon!
 
 ## 🏆 Certifications & Achievements
 
-
-
 <table>
   <tr>
     <td><a href="https://learn.microsoft.com/en-us/users/tristanchidley-7694/credentials?tab=applied-skills-tab"><img src="Introduction_to_Git_Microsoft_Learn.png" width="100"></a></td>
