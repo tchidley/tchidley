@@ -32,6 +32,41 @@
 ## 🎓 Academic Achievements
 
 
+<table>
+<tr>
+<td align="center">
+<b>University of Guelph</b><br><br>
+<img src="./Degree_University_of_guelph_enhanced.png" width="180" alt="Guelph Degree">
+<br><br>
+<strong>Bachelor of Science (Honours)</strong><br>
+Biochemistry
+</td>
+
+<td align="center">
+<b>Western University</b><br><br>
+<img src="./Degree_Western_university_enhanced.png" width="180" alt="Western Degree">
+<br><br>
+<strong>Master of Science</strong><br>
+Chemistry
+</td>
+
+<td align="center">
+<b>University of Waterloo</b><br><br>
+<img src="./Degree_University_of_waterloo_enhanced.png" width="180" alt="Waterloo Degree">
+<br><br>
+<strong>Doctor of Philosophy</strong><br>
+Chemistry
+</td>
+</tr>
+</table>
+
+
+
+
+
+
+
+
 
 
 <table>
