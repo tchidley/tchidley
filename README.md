@@ -61,7 +61,6 @@ More projects coming soon!
 
 
 
-
 ## 🏆 Certifications & Achievements
 
 <table>
@@ -70,17 +69,12 @@ More projects coming soon!
     <td><a href="https://work.mercor.com/verify/MRC-2026-2S3SH7"><img src="Certificate_Mercor_Introduction_to_Agents.png" width="100"></a></td>
     <td><a href="https://work.mercor.com/verify/MRC-2026-KAJAMTJU"><img src="Certificate_Mastering_Model_Mechanics_Mercor_2026.png" width="100"></a></td>
     <td><img src="Certificate_Great_Learning_Artificial_Intelligence_with_Python_2026.png" width="100"></td>
-    <td><a href="https://verify.skilljar.com/c/93favid4y3kd"><img src="AI_Fluency_Framework_Foundations_Anthropic.png" width="100"></td>
-    <td><a href="https://courses.analyticsvidhya.com/certificates/wnfcxei99i"><img src="Analytics_Vidhya_Introduction_to_Python_2026.png" width="100"></td>
+    <td><a href="https://verify.skilljar.com/c/93favid4y3kd"><img src="AI_Fluency_Framework_Foundations_Anthropic.png" width="100"></a></td>
+    <td><a href="https://verify.skilljar.com/c/733r5ddmbg9k"><img src="Teaching_AI_Fluency_Framework_Certificate_Anthropic.png" width="100"></a></td>
+    <td><a href="https://verify.skilljar.com/c/2jcmib4qybmx"><img src="AI_Fluency_AI_Capabilities_Limitations_Anthropic.png" width="100"></a></td>
+    <td><a href="https://courses.analyticsvidhya.com/certificates/wnfcxei99i"><img src="Analytics_Vidhya_Introduction_to_Python_2026.png" width="100"></a></td>
   </tr>
 </table>
-
-
-
-
-
-
-
 
 
 
