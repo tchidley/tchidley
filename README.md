@@ -29,34 +29,36 @@
 
 
 
+## 🎓 Academic Achievements
 
-<section class="education">
 
-  ## 🎓 Academic Achievements
-
-  <div class="degrees">
-
-    <div class="degree">
-      <h3>University of Guelph</h3>
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <strong>University of Guelph</strong>
+      <br><br>
       <img src="Degree_University_of_guelph_enhanced.png"
+           width="100%"
            alt="University of Guelph Degree">
-    </div>
+    </td>
 
-    <div class="degree">
-      <h3>Western University</h3>
+    <td align="center" width="33%">
+      <strong>Western University</strong>
+      <br><br>
       <img src="Degree_Western_university_enhanced.png"
+           width="100%"
            alt="Western University Degree">
-    </div>
+    </td>
 
-    <div class="degree">
-      <h3>University of Waterloo</h3>
+    <td align="center" width="33%">
+      <strong>University of Waterloo</strong>
+      <br><br>
       <img src="Degree_University_of_waterloo_enhanced.png"
+           width="100%"
            alt="University of Waterloo Degree">
-    </div>
-
-  </div>
-</section>
-
+    </td>
+  </tr>
+</table>
 
 
 
