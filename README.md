@@ -32,7 +32,7 @@
 
 <section class="education">
 
-  <h2>🎓 Academic Achievements</h2>
+  ## 🎓 Academic Achievements
 
   <div class="degrees">
 
