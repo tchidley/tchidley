@@ -75,29 +75,9 @@ Chemistry
 <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="55"></td>
 <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="55"></td>
 <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="55"></td>
-  
 </tr>
 </table>
 
-
-
-## 🛠 Technologies & Tools
-
-<table>
-<tr>
-<td align="center" valign="top">Python<br><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="55"></td>
-<td align="center" valign="top">NumPy<br><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" height="55"></td>
-<td align="center" valign="top">MoviePy<br><img src="python_moviepy.png" height="55"></td>
-<td align="center" valign="top">Pillow<br><img src="python_pillow.png" height="55"></td>
-<td align="center" valign="top">GitHub<br><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" height="55"></td>
-<td align="center" valign="top">VS Code<br><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" height="55"></td>
-<td align="center" valign="top">HTML<br><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" height="55"></td>
-<td align="center" valign="top">CSS<br><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" height="55"></td>
-<td align="center" valign="top">JavaScript<br><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" height="55"></td>
-<td align="center" valign="top">Live Server<br><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" height="55"></td>
-<td align="center" valign="top">Linux<br><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" height="55"></td>
-</tr>
-</table>
 
 
 
