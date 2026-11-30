@@ -85,8 +85,6 @@ Chemistry
 
 
 
-
-
 ## 🚀 Featured Projects
 
 More projects coming soon!
