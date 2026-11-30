@@ -63,7 +63,21 @@ Chemistry
 
 
 
+## 🛠 Technologies & Tools
 
+<table>
+<tr>
+<td align="center">Python<br><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="55"></td>
+<td align="center">NumPy<br><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="55"></td>
+<td align="center">MoviePy<br><img src="https://zulko.github.io/moviepy/_static/medias/logo.png" width="55"></td>
+<td align="center">Pillow<br><img src="https://raw.githubusercontent.com/python-pillow/pillow-logo/main/pillow-logo-dark-text-1280x640.png" width="55"></td>
+<td align="center">GitHub<br><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="55"></td>
+<td align="center">VS Code<br><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="55"></td>
+<td align="center">HTML5<br><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="55"></td>
+<td align="center">CSS3<br><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="55"></td>
+<td align="center">JavaScript<br><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="55"></td>
+</tr>
+</table>
 
 
 
