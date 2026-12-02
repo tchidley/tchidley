@@ -1,5 +1,4 @@
 
-
 <p align="center">
   <img src="profile-banner.png" width="100%" />
 </p>
@@ -62,63 +61,22 @@ Chemistry
 </table>
 
 
-
-
-
-
 ## 🛠 Technologies & Tools
 
 <table>
 <tr>
-<td align="center" style="border: 1px solid #888; padding: 5px;">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="55">
-</td>
-<td align="center" style="border: 1px solid #888; padding: 5px;">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="55">
-</td>
-<td align="center" style="border: 1px solid #888; padding: 5px;">
-<img src="python_moviepy.png" width="55">
-</td>
-<td align="center" style="border: 1px solid #888; padding: 5px;">
-<img src="python_pillow_library.png" width="55">
-</td>
-<td align="center" style="border: 1px solid #888; padding: 5px;">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="55">
-</td>
-<td align="center" style="border: 1px solid #888; padding: 5px;">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="55">
-</td>
-<td align="center" style="border: 1px solid #888; padding: 5px;">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="55">
-</td>
-<td align="center" style="border: 1px solid #888; padding: 5px;">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="55">
-</td>
-<td align="center" style="border: 1px solid #888; padding: 5px;">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="55">
-</td>
-<td align="center" style="border: 1px solid #888; padding: 5px;">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="55">
-</td>
+<td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="55"></td>
+<td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="55"></td>
+<td align="center"><img src="python_moviepy.png" width="55"></td>
+<td align="center"><img src="python_pillow_library.png" width="55"></td>
+<td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="55"></td>
+<td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="55"></td>
+<td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="55"></td>
+<td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="55"></td>
+<td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="55"></td>
+<td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="55"></td>
 </tr>
-
-
-<tr>
-<td align="center" style="border: 1px solid #888; padding: 5px;">
-<img src="https://images.g2crowd.com/uploads/product/image/large_detail/large_detail_332ff8d53521475a05cb98d32d3e341e/imageio.png" width="55">
-</td>
-<td align="center" style="border: 1px solid #888; padding: 5px;">
-<img src="https://matplotlib.org/stable/_static/logo2.svg" width="55">
-</td>
-<td align="center" style="border: 1px solid #888; padding: 5px;">
-<img src="https://cdn.simpleicons.org/opencv/5C3EE8" width="55">
-</td>
-</tr>
-
-
-
-
-
+</table>
 
 
 
