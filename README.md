@@ -101,18 +101,19 @@ Chemistry
 </td>
 </tr>
 
+
 <tr>
 <td align="center" style="border: 1px solid #888; padding: 5px;">
 <img src="https://images.g2crowd.com/uploads/product/image/large_detail/large_detail_332ff8d53521475a05cb98d32d3e341e/imageio.png" width="55">
 </td>
 <td align="center" style="border: 1px solid #888; padding: 5px;">
-<img src="https://cdn.simpleicons.org/matplotlib/11557c" width="55">
+<img src="https://matplotlib.org/stable/_static/logo2.svg" width="55">
 </td>
 <td align="center" style="border: 1px solid #888; padding: 5px;">
 <img src="https://cdn.simpleicons.org/opencv/5C3EE8" width="55">
 </td>
 </tr>
-</table>
+
 
 
 
