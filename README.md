@@ -63,6 +63,7 @@ Chemistry
 
 
 
+
 ## 🛠 Technologies & Tools
 
 <table>
@@ -78,7 +79,16 @@ Chemistry
 <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="55"></td>
 <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="55"></td>
 </tr>
+<tr>
+<td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/imageio/imageio-original.svg" width="55"></td>
+<td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" width="55"></td>
+<td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/opencv/opencv-original.svg" width="55"></td>
+</tr>
 </table>
+
+
+
+
 
 
 
