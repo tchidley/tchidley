@@ -135,4 +135,5 @@ More projects coming soon!
 
 <p align="center">
   Thanks for visiting my profile!
+  Check out my website: ## https://tchidley.github.io
 </p>
