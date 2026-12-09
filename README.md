@@ -133,7 +133,10 @@ More projects coming soon!
 
 ---
 
+
 <p align="center">
-  Thanks for visiting my profile!
-  Check out my website: ## https://tchidley.github.io
+  Thanks for visiting my profile!<br>
+  Check out my website: <a href="https://tchidley.github.io"><strong>tchidley.github.io</strong></a>
 </p>
+
+
